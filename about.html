@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <meta name="viewport" content="width=device-width, initial-scale=1"/>
+        <link rel="stylesheet" href="styleforabout.css"/>
+        <title>Maashin</title>
+    </head>
+    <body>
+        <header>
+            <div class="navbar">
+                <div class="logo"><a href="">Maashin.</a></div>
+                <ul class="links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                </ul>
+                <div class="toggle_btn">
+                    <i class="fa-solid fa-bars"></i>
+
+                </div>
+            </div>
+            
+            <div class="dropdown_menu">
+                <li><a href="hero">Home</a></li>
+                <li><a href="hero">AbouT</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <button href="#" class="action_btn">Get Started.</button>
+            </div>
+        </header>
+        <script>
+            const toggleBtn = document.querySelector('.toggle_btn')
+            const toggleBtnIcon = document.querySelector('.toggle_btn i')
+            const dropDownMenu = document.querySelector('.dropdown_menu')
+
+            toggleBtn.onclick = function () {
+                dropDownMenu.classList.toggle('open')
+                const isOpen = dropDownMenu.classList.contains('Open')
+
+                toggleBtnIcon.classList = isOpen
+                ? 'fa-solid fa-mark'
+                : 'fa-solid fa-bars'
+            }
+        </script>
+    </body>
+    <body>
+        <h1 style="color: aqua; font-family: Verdana, Geneva, Tahoma, sans-serif;">About!</h1>
+        <br>
+        <button style="background-color: black; border-radius: 10px; font-family: 'Times New Roman', Times, serif;">Hello welcome to Maashin.
+            <br>
+            Hello and welcome!
+
+We’re glad you’re here. At our core, we are a forward-thinking digital company focused on building powerful, modern websites that help businesses grow and stand out online.
+
+We specialize in website design and development, creating clean, responsive, and user-friendly experiences tailored to your brand. Beyond design, we also offer penetration testing services to help identify vulnerabilities and strengthen your website’s security—because a great website should not only look good, but also be safe and reliable.
+
+Our mission is simple: to combine creativity, technology, and security to deliver solutions you can trust.
+
+Let’s build something amazing together.
+        </button>
+        <br>
+        <br>
+        <h1 style="color: green; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">Founder. </h1>
+        <br>
+        <button style="background-color: black; border-radius: 15px; font-family: 'Times New Roman', Times, serif;">
+            <p>
+                 <img src="image/about2.jpeg" height="100" style="border-radius: 50px;">
+                Welcome to Maashin. Our mission is simple: <br>to provide businesses with a digital foundation they can trust.
+We realized early on that many companies struggle to balance aesthetics with security. <br>That’s why we built a team that masters the full spectrum—creating beautiful user experiences, stress-testing systems against modern threats, and crafting marketing stories that resonate. Whether we are designing your first site or securing your enterprise data, Maashin is your dedicated partner in digital excellence.
+        </p>
+        </button>
+        <br>
+        <h1 style="color: darkblue; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;" >Services.</h1>
+        <br>
+        <button style="border-radius: 15px; background-color: darkgreen  ; font-family: 'Times New Roman', Times, serif; ">
+            <p>
+                Building, Securing, and Scaling Your Vision.
+Most agencies only do one piece of the puzzle. At [Company Name], we provide the full picture. Our mission is to take your idea from a raw concept to a market-leading product.
+We start by building high-performance Web Applications tailored to your needs. We then stress-test that foundation with elite Penetration Testing to ensure your data (and your customers) are safe from day one. Finally, we launch your brand into the spotlight with data-driven Product Advertising that converts clicks into revenue.
+            </p>
+        </button>
+</body>
+</html>

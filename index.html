@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <meta name="viewport" content="width=device-width, initial-scale=1"/>
+        <link rel="stylesheet" href="style.css"/>
+        <title>Maashin</title>
+    </head>
+    <body>
+        <header>
+            <div class="navbar">
+                <div class="logo"><a href="">Maashin.</a></div>
+                <ul class="links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                </ul>
+                <button href="#" class="action_btn">Get Started</button>
+                <div class="toggle_btn">
+                    <i class="fa-solid fa-bars"></i>
+
+                </div>
+            </div>
+            
+            <div class="dropdown_menu">
+                <li><a href="hero">Home</a></li>
+                <li><a href="hero">AbouT</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                <button href="blog.html" class="action_btn">Get Started.</button>
+            </div>
+        </header>
+
+        <script>
+            const toggleBtn = document.querySelector('.toggle_btn')
+            const toggleBtnIcon = document.querySelector('.toggle_btn i')
+            const dropDownMenu = document.querySelector('.dropdown_menu')
+
+            toggleBtn.onclick = function () {
+                dropDownMenu.classList.toggle('open')
+                const isOpen = dropDownMenu.classList.contains('Open')
+
+                toggleBtnIcon.classList = isOpen
+                ? 'fa-solid fa-mark'
+                : 'fa-solid fa-bars'
+            }
+        </script>
+    </body>
+    <body>
+        <p>
+    </body>
+</html>
